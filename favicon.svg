@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a4fb8"/>
+      <stop offset="1" stop-color="#0d6efd"/>
+    </linearGradient>
+    <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ec0f7"/>
+      <stop offset="1" stop-color="#1d8fe0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo arredondado -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+
+  <!-- Béquer -->
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <!-- Borda do frasco -->
+    <path d="M22 16 L22 22 L18 40 Q17 50 27 50 L37 50 Q47 50 46 40 L42 22 L42 16"/>
+    <!-- Boca do frasco -->
+    <path d="M20 16 L44 16"/>
+    <!-- Bico -->
+    <path d="M20 16 L17 13 M44 16 L47 13"/>
+  </g>
+
+  <!-- Líquido -->
+  <path d="M19 34 Q17 50 27 50 L37 50 Q47 50 45 34 Q38 38 32 36 Q26 34 19 34 Z" fill="url(#liq)" opacity="0.95"/>
+
+  <!-- Bolhas -->
+  <circle cx="27" cy="40" r="1.8" fill="#ffffff" opacity="0.8"/>
+  <circle cx="35" cy="44" r="1.4" fill="#ffffff" opacity="0.7"/>
+  <circle cx="31" cy="46" r="1.1" fill="#ffffff" opacity="0.6"/>
+</svg>
